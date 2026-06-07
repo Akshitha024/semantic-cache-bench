@@ -1,0 +1,22 @@
+...............                                                          [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.3-final-0 _______________
+
+Name                           Stmts   Miss  Cover
+--------------------------------------------------
+src/scb/__init__.py                1      0   100%
+src/scb/backends/__init__.py       0      0   100%
+src/scb/backends/cache.py         89     13    85%
+src/scb/bench/__init__.py          0      0   100%
+src/scb/bench/run.py              28      0   100%
+src/scb/cli/__init__.py            0      0   100%
+src/scb/cli/main.py               20     20     0%
+src/scb/corpus/__init__.py         0      0   100%
+src/scb/corpus/synthesize.py      34      0   100%
+src/scb/runner.py                 24      0   100%
+src/scb/types.py                  29      0   100%
+src/scb/viz/__init__.py            0      0   100%
+src/scb/viz/charts.py             77      1    99%
+--------------------------------------------------
+TOTAL                            302     34    89%
+15 passed in 0.84s

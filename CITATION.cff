@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: semantic-cache-bench
+message: "Production semantic-cache benchmark for LLM applications."
+authors:
+  - family-names: "Lingampally"
+    given-names: "Akshitha Reddy"
+date-released: "2024-10-18"
+version: "0.4.0"
+license: "MIT"
+url: "https://github.com/Akshitha024/semantic-cache-bench"

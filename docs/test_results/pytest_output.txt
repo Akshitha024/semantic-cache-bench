@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/mani/Projects/akshitha-portfolio/projects/semantic-cache-bench/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/mani/Projects/akshitha-portfolio/projects/semantic-cache-bench
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 15 items
+
+tests/test_bench.py::test_no_cache_zero_hit_rate PASSED                  [  6%]
+tests/test_bench.py::test_exact_lru_hits_exact_repeats PASSED            [ 13%]
+tests/test_bench.py::test_faiss_semantic_beats_exact_lru_on_near_dups PASSED [ 20%]
+tests/test_cache.py::test_exact_lru_returns_stored_value PASSED          [ 26%]
+tests/test_cache.py::test_exact_lru_evicts_oldest PASSED                 [ 33%]
+tests/test_cache.py::test_exact_lru_no_semantic_hit PASSED               [ 40%]
+tests/test_cache.py::test_faiss_semantic_returns_near_dup_hit PASSED     [ 46%]
+tests/test_cache.py::test_faiss_semantic_misses_far_query PASSED         [ 53%]
+tests/test_cache.py::test_no_cache_always_misses PASSED                  [ 60%]
+tests/test_runner.py::test_runner_smoke PASSED                           [ 66%]
+tests/test_synth.py::test_seed_determinism[11] PASSED                    [ 73%]
+tests/test_synth.py::test_seed_determinism[17] PASSED                    [ 80%]
+tests/test_synth.py::test_seed_determinism[23] PASSED                    [ 86%]
+tests/test_synth.py::test_mix_proportions_roughly_match PASSED           [ 93%]
+tests/test_synth.py::test_embeddings_l2_normalized PASSED                [100%]
+
+============================== 15 passed in 0.70s ==============================
