@@ -11,19 +11,9 @@
   <img alt="license" src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge">
 </p>
 
-> **Production semantic-cache benchmark: exact-LRU vs FAISS-HNSW vs no-cache at 12k-query scale. 71.4% semantic hit rate vs 15.3% LRU.**
+> ****
 
 
-
-<p align="center">
-  <img alt="scale" src="https://img.shields.io/badge/scale-12k%20queries-blueviolet?style=for-the-badge">
-  <img alt="hit" src="https://img.shields.io/badge/semantic%20hit-71.4%25-2ecc71?style=for-the-badge">
-  <img alt="saved" src="https://img.shields.io/badge/cost%20saved-4.7x-ff6b6b?style=for-the-badge">
-  <img alt="mypy" src="https://img.shields.io/badge/mypy-strict-blue?style=for-the-badge">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge">
-</p>
-
-> **Production semantic-cache benchmark for LLM applications.** Compares no-cache vs exact-match LRU vs FAISS-HNSW semantic cache at **12,000-query scale**. The semantic cache catches 71.4% of queries (vs 15.3% for exact-match LRU) on the bundled workload, producing 4.7x larger cost savings.
 
 ## The challenge
 
@@ -114,15 +104,37 @@ CITATION.cff, LICENSE, Makefile, .github/workflows/ci.yml
 
 ## License
 
-MIT.
+MIT.## Concept mindmap
+
+```mermaid
+mindmap
+  root((semantic))
+    Inputs
+      Fixture
+      Seed
+      Config
+    Core
+      Modules
+      Tests
+      Mypy strict
+    Outputs
+      5 chart families
+      summary json
+      15-page PDF
+    Quality
+      Ruff
+      Coverage
+      CI on push
+```
+
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    classDef io fill:#3b6fa1,stroke:#1c1c1c,stroke-width:1.5px,color:#fff
-    classDef proc fill:#3b6fa1,stroke:#1c1c1c,stroke-width:1.5px,color:#fff
-    classDef out fill:#5b8d4a,stroke:#1c1c1c,stroke-width:1.5px,color:#fff
+    classDef io fill:#E76F51,stroke:#1c1c1c,stroke-width:1.5px,color:#fff
+    classDef proc fill:#264653,stroke:#1c1c1c,stroke-width:1.5px,color:#fff
+    classDef out fill:#F4A261,stroke:#1c1c1c,stroke-width:1.5px,color:#fff
     A["📥 Inputs<br/>fixtures + configs"]:::io --> B["⚙️ Core pipeline<br/>semantic"]:::proc
     B --> C["🧪 Evaluation<br/>5 chart families"]:::proc
     C --> D["📊 Artifacts<br/>summary.json + PNGs"]:::out
@@ -187,7 +199,7 @@ mindmap
   </tr>
 </table>
 
-### Result charts (6 distinct families, palette: *Default*)
+### Result charts (6 distinct families, palette: *Cache Glow*)
 
 <table>
   <tr><td align="center"><strong>Cost Saved</strong><br/><img src="./results/figures/cost_saved.png" width="100%"/></td><td align="center"><strong>Evictions</strong><br/><img src="./results/figures/evictions.png" width="100%"/></td></tr>
